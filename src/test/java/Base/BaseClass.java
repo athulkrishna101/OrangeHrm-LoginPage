@@ -15,11 +15,11 @@ public class BaseClass {
 	public  WebDriver driver;
 	@BeforeMethod
 	public void setup() throws IOException {
-		
+		//this is for opening the webpage
 		ConfigReader d = new ConfigReader(); 
 		
 		driver =  new ChromeDriver();
-		driver.manage().window().maximize();
+		
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
 		driver.get(d.getProperties("url"));
 		
