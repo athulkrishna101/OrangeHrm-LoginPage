@@ -1,4 +1,8 @@
 eclipse.preferences.version=1
 encoding//src/main/java=UTF-8
 encoding//src/test/java=UTF-8
+<<<<<<< HEAD
+=======
+encoding//src/test/resources=UTF-8
+>>>>>>> b6b0c71bae326d94c72f91b5f338954e8ddd2e60
 encoding/<project>=UTF-8

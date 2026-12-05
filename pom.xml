@@ -4,10 +4,17 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>Zopple</groupId>
+<<<<<<< HEAD
   <artifactId>PomPractice</artifactId>
   <version>0.0.1-SNAPSHOT</version>
 
   <name>PomPractice</name>
+=======
+  <artifactId>OrangeHrm</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+
+  <name>OrangeHrm</name>
+>>>>>>> b6b0c71bae326d94c72f91b5f338954e8ddd2e60
   <!-- FIXME change it to the project's website -->
   <url>http://www.example.com</url>
 
@@ -40,6 +47,7 @@
       <artifactId>junit-jupiter-params</artifactId>
       <scope>test</scope>
     </dependency>
+<<<<<<< HEAD
     <!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
 <dependency>
     <groupId>org.seleniumhq.selenium</groupId>
@@ -54,6 +62,22 @@
     <version>7.11.0</version>
     <scope>test</scope>
 </dependency>
+=======
+	    <!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
+	<dependency>
+	    <groupId>org.seleniumhq.selenium</groupId>
+	    <artifactId>selenium-java</artifactId>
+	    <version>4.50.0</version>
+	    <scope>compile</scope>
+	</dependency>
+		<!-- Source: https://mvnrepository.com/artifact/org.testng/testng -->
+	<dependency>
+	    <groupId>org.testng</groupId>
+	    <artifactId>testng</artifactId>
+	    <version>7.11.0</version>
+	    <scope>test</scope>
+	</dependency>
+>>>>>>> b6b0c71bae326d94c72f91b5f338954e8ddd2e60
   </dependencies>
 
   <build>
